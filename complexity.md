@@ -82,7 +82,7 @@ The Big O notation of an algorithm can be simplified using the following two rul
 
 Constant time complexity represents the most efficient scenario for an algorithm, where execution time remains constant regardless of input size. Achieving constant time complexity often involves eliminating loops and recursive calls. Examples:
 
-- Read and write in a [hash table](./hashtable/README.md)
+- Read and write in a [hash table](./hashtable/README.md) (on average, the worst case is O(n))
 - Enqueue and Dequeue in a [queue](./queue/README.md)
 - Push and Pop in a [stack](./stack/README.md)
 - Find the minimum or maximum in a [heap](./heap/README.md)
@@ -94,7 +94,7 @@ Constant time complexity represents the most efficient scenario for an algorithm
 Attaining logarithmic time complexity in an algorithm is highly desirable as it eliminates the need to iterate through every input to solve a given problem. Examples:
 
 - Searching sorted items using [Binary Search](./dnc/binary_search.go)
-- Inserting, Deleting, and Searching in a [Binary Search Tree](./tree/README.md)
+- Inserting, Deleting, and Searching in a balanced [Binary Search Tree](./tree/README.md) (the worst case is O(n))
 - Push and Pop in a [heap](./heap/README.md)
 - [Square Root](./dnc/square_root.go)
 - [Median in a Stream](./heap/median_in_a_stream.go)
@@ -113,7 +113,7 @@ Linear time complexity is considered favorable when an algorithm traverses every
 The time complexity of O(n*Log n) is commonly observed when it is necessary to iterate through all inputs and simultaneously yield an outcome through an efficient operation. Sorting is a common example. It is impossible to sort items faster than O(n*Log n). Examples:
 
 - [Merge Sort](./dnc/merge_sort.go)
-- [Quick Sort](./dnc/quick_sort.go)
+- [Quick Sort](./dnc/quick_sort.go) (on average, the worst case is O(n^2))
 - [Heap Sort](./heap/heap_sort.go)
 - [Knapsack](./greedy/knapsack.go)
 - [Find Anagrams](./hashtable/find_anagrams.go)
@@ -123,8 +123,6 @@ The time complexity of O(n*Log n) is commonly observed when it is necessary to i
 Quadratic time complexity marks the initial threshold of problematic time complexity for algorithms. This complexity often arises when an algorithm includes nested loops involving inner and outer loops. Examples:
 
 - [Bubble Sort](./array/bubble_sort.go)
-- [Cheapest Flight](./graph/cheapest_flights.go)
-- [Remove Invalid Parentheses](./graph/remove_invalid_parentheses.go)
 
 ### Exponential O(2^n)
 
@@ -133,6 +131,8 @@ Exponential complexity is considered highly undesirable but represents only the 
 - [Climbing Stairs](./recursion/climbing_stairs.go)
 - [Towers of Hanoi](./dnc/towers_of_hanoi.go)
 - [Generate Parentheses](./backtracking/generate_parentheses.go)
+- [Cheapest Flight](./graph/cheapest_flights.go)
+- [Remove Invalid Parentheses](./graph/remove_invalid_parentheses.go)
 - Basic [Recursive](./recursion/README.md) implementation of Fibonacci
 
 ### Factorial O(n!)
